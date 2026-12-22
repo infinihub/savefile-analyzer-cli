@@ -30,7 +30,7 @@ jobs:
 
       - parallel:
           - name: Lint code
-            run: bun run lint
+            run: bun lint
 
           - name: Build
             run: bun run build
